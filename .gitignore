@@ -1,0 +1,19 @@
+## Build output
+bin/
+obj/
+
+## NuGet packages (restored automatically)
+*.user
+packages/
+
+## Visual Studio / Rider
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## OS
+Thumbs.db
+.DS_Store
