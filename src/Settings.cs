@@ -1,4 +1,4 @@
-using ModSettings;
+﻿using ModSettings;
 using System.Reflection;
 
 namespace SkillAdjustment
@@ -10,182 +10,182 @@ namespace SkillAdjustment
         [Section("SA.SEC_ARCHERY", Localize = true)]
 
         [Name("SA.ARCHERY_TOGGLE", Localize = true)]
-        [Description("Show or hide Archery Skills.\n\nAll changes made in game require a game reload to take effect")]
+        [Description("Показать или скрыть навыки стрельбы из лука.\n\nВсе изменения вступают в силу после перезагрузки.")]
         [Choice("+", "-")]
         public bool archery = false;
 
         [Name("SA.ARCHERY_CROUCH_LEVEL", Localize = true)]
-        [Description("Skill level required to fire bow while crouched. (Game default = 5)")]
+        [Description("Уровень навыка для стрельбы на корточках. (По умолчанию = 5)")]
         [Slider(1, 5)]
         public int CrouchLevel = 5;
 
         [Name("SA.ARCHERY_L1", Localize = true)]
-        [Description("Show or hide level 1 skills")]
+        [Description("Показать или скрыть навыки 1-го уровня")]
         [Choice("+", "-")]
         public bool archery1 = false;
 
         [Name("SA.BOW_SWAY", Localize = true)]
-        [Description("Reduce bow sway. (Game default = 0%)")]
+        [Description("Снижение раскачки лука. (Game default = 0%)")]
         [Slider(0, 100)]
         public int bowSway1 = 0;
 
         [Name("SA.BOW_DAMAGE", Localize = true)]
-        [Description("Adjust arrow damage. (Game default = 0%)")]
+        [Description("Настройка урона стрелой. (Game default = 0%)")]
         [Slider(0, 200)]
         public int bowDamage1 = 0;
 
         [Name("SA.BOW_CRITICAL", Localize = true)]
-        [Description("Adjust critical hit chance. (Game default = 0%)")]
+        [Description("Настройка шанса крит. попадания. (Game default = 0%)")]
         [Slider(0, 100)]
         public int bowCritical1 = 0;
 
         [Name("SA.BOW_BLEEDOUT", Localize = true)]
-        [Description("Reduce the time it takes for animals to bleed out. (Game default = 0%)")]
+        [Description("Сокращение времени кровопотери животного. (Game default = 0%)")]
         [Slider(0, 100)]
         public int bowBleedOut1 = 0;
 
         [Name("SA.BOW_CONDITION_LOSS", Localize = true)]
-        [Description("Reduce the amount of condition your bow losses after each use. (Game default = 0%)")]
+        [Description("Снижение износа лука за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int bowPerUseConditionLoss1 = 0;
 
         [Name("SA.ARCHERY_L2", Localize = true)]
-        [Description("Show or hide level 2 skills")]
+        [Description("Показать или скрыть навыки 2-го уровня")]
         [Choice("+", "-")]
         public bool archery2 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 15)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 15)")]
         [Slider(15, 500)]
         public int archeryTier2 = 15;
 
         [Name("SA.BOW_SWAY", Localize = true)]
-        [Description("Reduce bow sway. (Game default = 25%)")]
+        [Description("Снижение раскачки лука. (Game default = 25%)")]
         [Slider(0, 100)]
         public int bowSway2 = 25;
 
         [Name("SA.BOW_DAMAGE", Localize = true)]
-        [Description("Adjust arrow damage. (Game default = 10%)")]
+        [Description("Настройка урона стрелой. (Game default = 10%)")]
         [Slider(0, 200)]
         public int bowDamage2 = 10;
 
         [Name("SA.BOW_CRITICAL", Localize = true)]
-        [Description("Adjust critical hit chance. (Game default = 0%)")]
+        [Description("Настройка шанса крит. попадания. (Game default = 0%)")]
         [Slider(0, 100)]
         public int bowCritical2 = 0;
 
         [Name("SA.BOW_BLEEDOUT", Localize = true)]
-        [Description("Reduce the time it takes for animals to bleed out. (Game default = 0%)")]
+        [Description("Сокращение времени кровопотери животного. (Game default = 0%)")]
         [Slider(0, 100)]
         public int bowBleedOut2 = 0;
 
         [Name("SA.BOW_CONDITION_LOSS", Localize = true)]
-        [Description("Reduce the amount of condition your bow losses after each use. (Game default = 0%)")]
+        [Description("Снижение износа лука за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int bowPerUseConditionLoss2 = 0;
 
         [Name("SA.ARCHERY_L3", Localize = true)]
-        [Description("Show or hide level 3 skills")]
+        [Description("Показать или скрыть навыки 3-го уровня")]
         [Choice("+", "-")]
         public bool archery3 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 40)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 40)")]
         [Slider(40, 500)]
         public int archeryTier3 = 40;
 
         [Name("SA.BOW_SWAY", Localize = true)]
-        [Description("Reduce bow sway. (Game default = 50%)")]
+        [Description("Снижение раскачки лука. (Game default = 50%)")]
         [Slider(0, 100)]
         public int bowSway3 = 50;
 
         [Name("SA.BOW_DAMAGE", Localize = true)]
-        [Description("Adjust arrow damage. (Game default = 10%)")]
+        [Description("Настройка урона стрелой. (Game default = 10%)")]
         [Slider(0, 200)]
         public int bowDamage3 = 10;
 
         [Name("SA.BOW_CRITICAL", Localize = true)]
-        [Description("Adjust critical hit chance. (Game default = 15%)")]
+        [Description("Настройка шанса крит. попадания. (Game default = 15%)")]
         [Slider(0, 100)]
         public int bowCritical3 = 15;
 
         [Name("SA.BOW_BLEEDOUT", Localize = true)]
-        [Description("Reduce the time it takes for animals to bleed out. (Game default = 0%)")]
+        [Description("Сокращение времени кровопотери животного. (Game default = 0%)")]
         [Slider(0, 100)]
         public int bowBleedOut3 = 0;
 
         [Name("SA.BOW_CONDITION_LOSS", Localize = true)]
-        [Description("Reduce the amount of condition your bow losses after each use. (Game default = 0%)")]
+        [Description("Снижение износа лука за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int bowPerUseConditionLoss3 = 0;
 
         [Name("SA.ARCHERY_L4", Localize = true)]
-        [Description("Show or hide level 4 skills")]
+        [Description("Показать или скрыть навыки 4-го уровня")]
         [Choice("+", "-")]
         public bool archery4 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 75)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 75)")]
         [Slider(75, 500)]
         public int archeryTier4 = 75;
 
         [Name("SA.BOW_SWAY", Localize = true)]
-        [Description("Reduce bow sway. (Game default = 75%)")]
+        [Description("Снижение раскачки лука. (Game default = 75%)")]
         [Slider(0, 100)]
         public int bowSway4 = 75;
 
         [Name("SA.BOW_DAMAGE", Localize = true)]
-        [Description("Adjust arrow damage. (Game Default = 10%)")]
+        [Description("Настройка урона стрелой. (Game Default = 10%)")]
         [Slider(0, 200)]
         public int bowDamage4 = 10;
 
         [Name("SA.BOW_CRITICAL", Localize = true)]
-        [Description("Adjust critical hit chance. (Game default = 25%)")]
+        [Description("Настройка шанса крит. попадания. (Game default = 25%)")]
         [Slider(0, 100)]
         public int bowCritical4 = 25;
 
         [Name("SA.BOW_BLEEDOUT", Localize = true)]
-        [Description("Reduce the time it takes for animals to bleed out. (Game default = 25%)")]
+        [Description("Сокращение времени кровопотери животного. (Game default = 25%)")]
         [Slider(0, 100)]
         public int bowBleedOut4 = 25;
 
         [Name("SA.BOW_CONDITION_LOSS", Localize = true)]
-        [Description("Reduce the amount of condition your bow losses after each use. (Game default = 50%)")]
+        [Description("Снижение износа лука за каждый выстрел. (Game default = 50%)")]
         [Slider(0, 100)]
         public int bowPerUseConditionLoss4 = 50;
 
         [Name("SA.ARCHERY_L5", Localize = true)]
-        [Description("Show or hide level 5 skills")]
+        [Description("Показать или скрыть навыки 5-го уровня")]
         [Choice("+", "-")]
         public bool archery5 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 125)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 125)")]
         [Slider(125, 625)]
         public int archeryTier5 = 125;
 
         [Name("SA.BOW_SWAY", Localize = true)]
-        [Description("Reduce bow sway. (Game default = 75%)")]
+        [Description("Снижение раскачки лука. (Game default = 75%)")]
         [Slider(0, 100)]
         public int bowSway5 = 75;
 
         [Name("SA.BOW_DAMAGE", Localize = true)]
-        [Description("Adjust arrow damage. (Game default = 25%)")]
+        [Description("Настройка урона стрелой. (Game default = 25%)")]
         [Slider(0, 200)]
         public int bowDamage5 = 25;
 
         [Name("SA.BOW_CRITICAL", Localize = true)]
-        [Description("Adjust critical hit chance. (Game default = 50%)")]
+        [Description("Настройка шанса крит. попадания. (Game default = 50%)")]
         [Slider(0, 100)]
         public int bowCritical5 = 50;
 
         [Name("SA.BOW_BLEEDOUT", Localize = true)]
-        [Description("Reduce the time it takes for animals to bleed out. (Game default = 50%)")]
+        [Description("Сокращение времени кровопотери животного. (Game default = 50%)")]
         [Slider(0, 100)]
         public int bowBleedOut5 = 50;
 
         [Name("SA.BOW_CONDITION_LOSS", Localize = true)]
-        [Description("Reduce the amount of condition your bow losses after each use. (Game default = 50%)")]
+        [Description("Снижение износа лука за каждый выстрел. (Game default = 50%)")]
         [Slider(0, 100)]
         public int bowPerUseConditionLoss5 = 50;
 
@@ -195,132 +195,132 @@ namespace SkillAdjustment
         [Section("SA.SEC_HARVEST", Localize = true)]
 
         [Name("SA.HARVEST_TOGGLE", Localize = true)]
-        [Description("Show or hide harvesting Skills. \n\nAll changes made in game require a game reload to take effect")]
+        [Description("Показать или скрыть навыки разделки туш. \n\nВсе изменения вступают в силу после перезагрузки.")]
         [Choice("+", "-")]
         public bool harvest = false;
 
         [Name("SA.HARVEST_HOURS", Localize = true)]
-        [Description("Set the hours spent harvesting needed to gain a skill point. (Game default = 1 hour)")]
+        [Description("Кол-во часов разделки для получения очка навыка. (По умолчанию = 1 час)")]
         [Slider(0.25f, 12.00f, NumberFormat = "{0:#.00}")]
         public float harvestHoursForSkillPoint = 1.0f;
 
         [Name("SA.HARVEST_L1", Localize = true)]
-        [Description("Show or hide level 1 skills")]
+        [Description("Показать или скрыть навыки 1-го уровня")]
         [Choice("+", "-")]
         public bool harvest1 = false;
 
         [Name("SA.HARVEST_FROZEN", Localize = true)]
-        [Description("Adjust how frozen a carcass can be to harvest with bare hands. (Game default = 50% frozen)")]
+        [Description("Макс. заморозка туши для разделки голыми руками. (Game default = 50% frozen)")]
         [Slider(0, 100)]
         public int harvestFrozen1 = 50;
 
         [Name("SA.HARVEST_MEAT_TIME", Localize = true)]
-        [Description("Reduce the time it takes to harvest meat. \n(Game default = 0%)")]
+        [Description("Сокращение времени разделки мяса. \n(Game default = 0%)")]
         [Slider(0, 99)]
         public int meatHarvestTime1 = 0;
 
         [Name("SA.HARVEST_HIDE_GUT_TIME", Localize = true)]
-        [Description("Reduce the time it takes to harvest hides and guts. (Game default = 0%)")]
+        [Description("Сокращение времени разделки шкур и кишок. (Game default = 0%)")]
         [Slider(0, 99)]
         public int hideGutHarvestTime1 = 0;
 
         [Name("SA.HARVEST_L2", Localize = true)]
-        [Description("Show or hide level 2 skills")]
+        [Description("Показать или скрыть навыки 2-го уровня")]
         [Choice("+", "-")]
         public bool harvest2 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 15)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 15)")]
         [Slider(15, 1250)]
         public int harvestTier2 = 15;
 
         [Name("SA.HARVEST_FROZEN", Localize = true)]
-        [Description("How frozen a carcass can be to harvest with bare hands. (Game default = 50%)")]
+        [Description("Макс. заморозка туши для разделки голыми руками. (Game default = 50%)")]
         [Slider(0, 100)]
         public int harvestFrozen2 = 50;
 
         [Name("SA.HARVEST_MEAT_TIME", Localize = true)]
-        [Description("Reduce the time it takes to harvest meat. \n(Game default = 10%)")]
+        [Description("Сокращение времени разделки мяса. \n(Game default = 10%)")]
         [Slider(0, 99)]
         public int meatHarvestTime2 = 10;
 
         [Name("SA.HARVEST_HIDE_GUT_TIME", Localize = true)]
-        [Description("Reduce the time it takes to harvest hides and guts. (Game default = 0%)")]
+        [Description("Сокращение времени разделки шкур и кишок. (Game default = 0%)")]
         [Slider(0, 99)]
         public int hideGutHarvestTime2 = 0;
 
         [Name("SA.HARVEST_L3", Localize = true)]
-        [Description("Show or hide level 3 skills")]
+        [Description("Показать или скрыть навыки 3-го уровня")]
         [Choice("+", "-")]
         public bool harvest3 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 30)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 30)")]
         [Slider(30, 1250)]
         public int harvestTier3 = 30;
 
         [Name("SA.HARVEST_FROZEN", Localize = true)]
-        [Description("Adjust how frozen a carcass can be to harvest with bare hands. (Game default = 50%)")]
+        [Description("Макс. заморозка туши для разделки голыми руками. (Game default = 50%)")]
         [Slider(0, 100)]
         public int harvestFrozen3 = 50;
 
         [Name("SA.HARVEST_MEAT_TIME", Localize = true)]
-        [Description("Reduce the time it takes to harvest meat. \n(Game default = 25%)")]
+        [Description("Сокращение времени разделки мяса. \n(Game default = 25%)")]
         [Slider(0, 99)]
         public int meatHarvestTime3 = 25;
 
         [Name("SA.HARVEST_HIDE_GUT_TIME", Localize = true)]
-        [Description("Reduce the time it takes to harvest hides and guts. (Game default = 10%)")]
+        [Description("Сокращение времени разделки шкур и кишок. (Game default = 10%)")]
         [Slider(0, 99)]
         public int hideGutHarvestTime3 = 10;
 
         [Name("SA.HARVEST_L4", Localize = true)]
-        [Description("Show or hide level 4 skills")]
+        [Description("Показать или скрыть навыки 4-го уровня")]
         [Choice("+", "-")]
         public bool harvest4 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 50)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 50)")]
         [Slider(50, 1250)]
         public int harvestTier4 = 50;
 
         [Name("SA.HARVEST_FROZEN", Localize = true)]
-        [Description("Adjust how frozen a carcass can be to harvest with bare hands. (Game default = 75%)")]
+        [Description("Макс. заморозка туши для разделки голыми руками. (Game default = 75%)")]
         [Slider(0, 100)]
         public int harvestFrozen4 = 75;
 
         [Name("SA.HARVEST_MEAT_TIME", Localize = true)]
-        [Description("Reduce the time it takes to harvest meat. \n(Game default = 30%)")]
+        [Description("Сокращение времени разделки мяса. \n(Game default = 30%)")]
         [Slider(0, 99)]
         public int meatHarvestTime4 = 30;
 
         [Name("SA.HARVEST_HIDE_GUT_TIME", Localize = true)]
-        [Description("Reduce the time it takes to harvest hides and guts. (Game default = 20%)")]
+        [Description("Сокращение времени разделки шкур и кишок. (Game default = 20%)")]
         [Slider(0, 99)]
         public int hideGutHarvestTime4 = 20;
 
         [Name("SA.HARVEST_L5", Localize = true)]
-        [Description("Show or hide level 5 skills")]
+        [Description("Показать или скрыть навыки 5-го уровня")]
         [Choice("+", "-")]
         public bool harvest5 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 100)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 100)")]
         [Slider(100, 1250)]
         public int harvestTier5 = 100;
 
         [Name("SA.HARVEST_FROZEN", Localize = true)]
-        [Description("Adjust how frozen a carcass can be to harvest with bare hands. (Game default = 100%)")]
+        [Description("Макс. заморозка туши для разделки голыми руками. (Game default = 100%)")]
         [Slider(0, 100)]
         public int harvestFrozen5 = 100;
 
         [Name("SA.HARVEST_MEAT_TIME", Localize = true)]
-        [Description("Reduce the time it takes to harvest meat. \n(Game default = 50%)")]
+        [Description("Сокращение времени разделки мяса. \n(Game default = 50%)")]
         [Slider(0, 99)]
         public int meatHarvestTime5 = 50;
 
         [Name("SA.HARVEST_HIDE_GUT_TIME", Localize = true)]
-        [Description("Reduce the time it takes to harvest hides and guts. (Game default = 30%)")]
+        [Description("Сокращение времени разделки шкур и кишок. (Game default = 30%)")]
         [Slider(0, 99)]
         public int hideGutHarvestTime5 = 30;
 
@@ -330,7 +330,7 @@ namespace SkillAdjustment
         [Section("SA.SEC_COOKING", Localize = true)]
 
         [Name("SA.COOKING_TOGGLE", Localize = true)]
-        [Description("Show or hide cooking Skills.  \n\nAll changes made in game require a game reload to take effect")]
+        [Description("Показать или скрыть навыки готовки.  \n\nВсе изменения вступают в силу после перезагрузки.")]
         [Choice("+", "-")]
         public bool cooking = false;
 
@@ -345,122 +345,122 @@ namespace SkillAdjustment
         public int noPoisonLevel = 5;
 
         [Name("SA.COOKING_L1", Localize = true)]
-        [Description("Show or hide level 1 skills")]
+        [Description("Показать или скрыть навыки 1-го уровня")]
         [Choice("+", "-")]
         public bool cooking1 = false;
 
         [Name("SA.COOKING_CALORIE_BONUS", Localize = true)]
-        [Description("Adjust the amount of additional calories gained from cooked food. (Game default = 0%)")]
+        [Description("Бонус калорий от приготовленной еды. (Game default = 0%)")]
         [Slider(0, 100)]
         public int calorieBonus1 = 0;
 
         [Name("SA.COOKING_TIME", Localize = true)]
-        [Description("Reduce the time it takes to cook food. \n(Game default = 0%)")]
+        [Description("Сокращение времени приготовления еды. \n(Game default = 0%)")]
         [Slider(0, 99)]
         public int reduceCookingTime1 = 0;
 
         [Name("SA.COOKING_READY_TIME", Localize = true)]
-        [Description("Adjust Ready times. (Game default = 0%)")]
+        [Description("Корректировка времени готовности. (Game default = 0%)")]
         [Slider(0, 99)]
         public int readyTimeIncrease1 = 0;
 
         [Name("SA.COOKING_L2", Localize = true)]
-        [Description("Show or hide level 2 skills")]
+        [Description("Показать или скрыть навыки 2-го уровня")]
         [Choice("+", "-")]
         public bool cooking2 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 25)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 25)")]
         [Slider(25, 1750)]
         public int cookingTier2 = 25;
 
         [Name("SA.COOKING_CALORIE_BONUS", Localize = true)]
-        [Description("Adjust the amount of additional calories gained from cooked food. (Game default = 10%)")]
+        [Description("Бонус калорий от приготовленной еды. (Game default = 10%)")]
         [Slider(0, 100)]
         public int calorieBonus2 = 10;
 
         [Name("SA.COOKING_TIME", Localize = true)]
-        [Description("Reduce the time it takes to cook food. \n(Game default = 0%)")]
+        [Description("Сокращение времени приготовления еды. \n(Game default = 0%)")]
         [Slider(0, 99)]
         public int reduceCookingTime2 = 0;
 
         [Name("SA.COOKING_READY_TIME", Localize = true)]
-        [Description("Adjust Ready times. (Game default = 0%)")]
+        [Description("Корректировка времени готовности. (Game default = 0%)")]
         [Slider(0, 99)]
         public int readyTimeIncrease2 = 0;
 
         [Name("SA.COOKING_L3", Localize = true)]
-        [Description("Show or hide level 3 skills")]
+        [Description("Показать или скрыть навыки 3-го уровня")]
         [Choice("+", "-")]
         public bool cooking3 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 75)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 75)")]
         [Slider(75, 1750)]
         public int cookingTier3 = 75;
 
         [Name("SA.COOKING_CALORIE_BONUS", Localize = true)]
-        [Description("Adjust the amount of additional calories gained from cooked food. (Game default = 15%)")]
+        [Description("Бонус калорий от приготовленной еды. (Game default = 15%)")]
         [Slider(0, 100)]
         public int calorieBonus3 = 15;
 
         [Name("SA.COOKING_TIME", Localize = true)]
-        [Description("Reduce the time it takes to cook food. \n(Game default = 10%)")]
+        [Description("Сокращение времени приготовления еды. \n(Game default = 10%)")]
         [Slider(0, 99)]
         public int reduceCookingTime3 = 10;
 
         [Name("SA.COOKING_READY_TIME", Localize = true)]
-        [Description("Adjust Ready times. (Game default = 0%)")]
+        [Description("Корректировка времени готовности. (Game default = 0%)")]
         [Slider(0, 99)]
         public int readyTimeIncrease3 = 0;
 
         [Name("SA.COOKING_L4", Localize = true)]
-        [Description("Show or hide level 4 skills")]
+        [Description("Показать или скрыть навыки 4-го уровня")]
         [Choice("+", "-")]
         public bool cooking4 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 150)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 150)")]
         [Slider(150, 1750)]
         public int cookingTier4 = 150;
 
         [Name("SA.COOKING_CALORIE_BONUS", Localize = true)]
-        [Description("Adjust the amount of additional calories gained from cooked food. (Game default = 20%)")]
+        [Description("Бонус калорий от приготовленной еды. (Game default = 20%)")]
         [Slider(0, 100)]
         public int calorieBonus4 = 20;
 
         [Name("SA.COOKING_TIME", Localize = true)]
-        [Description("Reduce the time it takes to cook food. \n(Game default = 20%)")]
+        [Description("Сокращение времени приготовления еды. \n(Game default = 20%)")]
         [Slider(0, 99)]
         public int reduceCookingTime4 = 20;
 
         [Name("SA.COOKING_READY_TIME", Localize = true)]
-        [Description("Adjust Ready times. (Game default = 20%)")]
+        [Description("Корректировка времени готовности. (Game default = 20%)")]
         [Slider(0, 99)]
         public int readyTimeIncrease4 = 20;
 
         [Name("SA.COOKING_L5", Localize = true)]
-        [Description("Show or hide level 5 skills")]
+        [Description("Показать или скрыть навыки 5-го уровня")]
         [Choice("+", "-")]
         public bool cooking5 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 350)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 350)")]
         [Slider(350, 1750)]
         public int cookingTier5 = 350;
 
         [Name("SA.COOKING_CALORIE_BONUS", Localize = true)]
-        [Description("Adjust the amount of additional calories gained from cooked food. (Game default = 25%)")]
+        [Description("Бонус калорий от приготовленной еды. (Game default = 25%)")]
         [Slider(0, 100)]
         public int calorieBonus5 = 25;
 
         [Name("SA.COOKING_TIME", Localize = true)]
-        [Description("Reduce the time it takes to cook food. \n(Game default = 30%)")]
+        [Description("Сокращение времени приготовления еды. \n(Game default = 30%)")]
         [Slider(0, 99)]
         public int reduceCookingTime5 = 30;
 
         [Name("SA.COOKING_READY_TIME", Localize = true)]
-        [Description("Adjust Ready times. (Game default = 20%)")]
+        [Description("Корректировка времени готовности. (Game default = 20%)")]
         [Slider(0, 99)]
         public int readyTimeIncrease5 = 20;
 
@@ -470,132 +470,132 @@ namespace SkillAdjustment
         [Section("SA.SEC_FIRESTARTING", Localize = true)]
 
         [Name("SA.FIRE_TOGGLE", Localize = true)]
-        [Description("Show or hide Firestarting Skills. \n\nAll changes made in game require a game reload to take effect")]
+        [Description("Показать или скрыть навыки разведения огня. \n\nВсе изменения вступают в силу после перезагрузки.")]
         [Choice("+", "-")]
         public bool fireStarting = false;
 
         [Name("SA.FIRE_TINDER_REQ", Localize = true)]
-        [Description("Skill level required to start fires without tinder. (Game default = 3) (6 = Tinder is always required)")]
+        [Description("Уровень навыка для розжига без трута. (По умолчанию = 3) (6 = трут требуется всегда)")]
         [Slider(1, 6)]
         public int tinderLevelRequirement = 3;
 
         [Name("SA.FIRE_L1", Localize = true)]
-        [Description("Show or hide level 1 skills")]
+        [Description("Показать или скрыть навыки 1-го уровня")]
         [Choice("+", "-")]
         public bool fireStarting1 = false;
 
         [Name("SA.FIRE_BASE_CHANCE", Localize = true)]
-        [Description("Adjust the bonus to fire starting chance. \n(Game default = 40%)")]
+        [Description("Бонус к шансу успешного розжига. \n(Game default = 40%)")]
         [Slider(0, 100)]
         public int fireBaseChance1 = 40;
 
         [Name("SA.FIRE_DURATION", Localize = true)]
-        [Description("Adjust the bonus to how much longer fires last. (Game default = 0%)")]
+        [Description("Увеличение продолжительности горения. (Game default = 0%)")]
         [Slider(0, 200)]
         public int fireDurationBonus1 = 0;
 
         [Name("SA.FIRE_SPEED", Localize = true)]
-        [Description("Adjust the bonus to how fast you start fires. \n(Game default = 0%)")]
+        [Description("Ускорение розжига. \n(Game default = 0%)")]
         [Slider(0, 100)]
         public int quickerFireStarting1 = 0;
 
         [Name("SA.FIRE_L2", Localize = true)]
-        [Description("Show or hide level 2 skills")]
+        [Description("Показать или скрыть навыки 2-го уровня")]
         [Choice("+", "-")]
         public bool fireStarting2 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 20)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 20)")]
         [Slider(20, 500)]
         public int fireTier2 = 20;
 
         [Name("SA.FIRE_BASE_CHANCE", Localize = true)]
-        [Description("Adjust the bonus to fire starting chance. \n(Game default = 55%)")]
+        [Description("Бонус к шансу успешного розжига. \n(Game default = 55%)")]
         [Slider(0, 100)]
         public int fireBaseChance2 = 55;
 
         [Name("SA.FIRE_DURATION", Localize = true)]
-        [Description("Adjust the bonus to how much longer fires last. (Game default = 10%)")]
+        [Description("Увеличение продолжительности горения. (Game default = 10%)")]
         [Slider(0, 200)]
         public int fireDurationBonus2 = 10;
 
         [Name("SA.FIRE_SPEED", Localize = true)]
-        [Description("Adjust the bonus to how fast you start fires. \n(Game default = 0%)")]
+        [Description("Ускорение розжига. \n(Game default = 0%)")]
         [Slider(0, 100)]
         public int quickerFireStarting2 = 0;
 
         [Name("SA.FIRE_L3", Localize = true)]
-        [Description("Show or hide level 3 skills")]
+        [Description("Показать или скрыть навыки 3-го уровня")]
         [Choice("+", "-")]
         public bool fireStarting3 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 50)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 50)")]
         [Slider(50, 500)]
         public int fireTier3 = 50;
 
         [Name("SA.FIRE_BASE_CHANCE", Localize = true)]
-        [Description("Adjust the bonus to fire starting chance. \n(Game default = 65%)")]
+        [Description("Бонус к шансу успешного розжига. \n(Game default = 65%)")]
         [Slider(0, 100)]
         public int fireBaseChance3 = 65;
 
         [Name("SA.FIRE_DURATION", Localize = true)]
-        [Description("Adjust the bonus to how much longer fires last. (Game default = 10%)")]
+        [Description("Увеличение продолжительности горения. (Game default = 10%)")]
         [Slider(0, 200)]
         public int fireDurationBonus3 = 10;
 
         [Name("SA.FIRE_SPEED", Localize = true)]
-        [Description("Adjust the bonus to how fast you start fires. \n(Game default = 0%)")]
+        [Description("Ускорение розжига. \n(Game default = 0%)")]
         [Slider(0, 100)]
         public int quickerFireStarting3 = 0;
 
         [Name("SA.FIRE_L4", Localize = true)]
-        [Description("Show or hide level 4 skills")]
+        [Description("Показать или скрыть навыки 4-го уровня")]
         [Choice("+", "-")]
         public bool fireStarting4 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 100)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 100)")]
         [Slider(100, 1000)]
         public int fireTier4 = 100;
 
         [Name("SA.FIRE_BASE_CHANCE", Localize = true)]
-        [Description("Adjust the bonus to fire starting chance. \n(Game default = 75%)")]
+        [Description("Бонус к шансу успешного розжига. \n(Game default = 75%)")]
         [Slider(0, 100)]
         public int fireBaseChance4 = 75;
 
         [Name("SA.FIRE_DURATION", Localize = true)]
-        [Description("Adjust the bonus to how much longer fires last. (Game default = 25%)")]
+        [Description("Увеличение продолжительности горения. (Game default = 25%)")]
         [Slider(0, 200)]
         public int fireDurationBonus4 = 25;
 
         [Name("SA.FIRE_SPEED", Localize = true)]
-        [Description("Adjust the bonus to how fast you start fires. \n(Game default = 0%)")]
+        [Description("Ускорение розжига. \n(Game default = 0%)")]
         [Slider(0, 100)]
         public int quickerFireStarting4 = 0;
 
         [Name("SA.FIRE_L5", Localize = true)]
-        [Description("Show or hide level 5 skills")]
+        [Description("Показать или скрыть навыки 5-го уровня")]
         [Choice("+", "-")]
         public bool fireStarting5 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 200)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 200)")]
         [Slider(200, 1000)]
         public int fireTier5 = 200;
 
         [Name("SA.FIRE_BASE_CHANCE", Localize = true)]
-        [Description("Adjust the bonus to fire starting chance. \n(Game default = 90%)")]
+        [Description("Бонус к шансу успешного розжига. \n(Game default = 90%)")]
         [Slider(0, 100)]
         public int fireBaseChance5 = 90;
 
         [Name("SA.FIRE_DURATION", Localize = true)]
-        [Description("Adjust the bonus to how much longer fires last. (Game default = 50%)")]
+        [Description("Увеличение продолжительности горения. (Game default = 50%)")]
         [Slider(0, 200)]
         public int fireDurationBonus5 = 50;
 
         [Name("SA.FIRE_SPEED", Localize = true)]
-        [Description("Adjust the bonus to how fast you start fires. \n(Game default = 50%)")]
+        [Description("Ускорение розжига. \n(Game default = 50%)")]
         [Slider(0, 100)]
         public int quickerFireStarting5 = 50;
 
@@ -605,152 +605,152 @@ namespace SkillAdjustment
         [Section("SA.SEC_GUNSMITHING", Localize = true)]
 
         [Name("SA.GUNSMITH_TOGGLE", Localize = true)]
-        [Description("Show or hide Gunsmithing Skills. \n\nAll changes made in game require a game reload to take effect")]
+        [Description("Показать или скрыть навыки оружейного дела. \n\nВсе изменения вступают в силу после перезагрузки.")]
         [Choice("+", "-")]
         public bool gunSmith = false;
 
         [Name("SA.GUNSMITH_L1", Localize = true)]
-        [Description("Show or hide level 1 skills")]
+        [Description("Показать или скрыть навыки 1-го уровня")]
         [Choice("+", "-")]
         public bool gunSmith1 = false;
 
         [Name("SA.GUNSMITH_AMMO_CRAFT", Localize = true)]
-        [Description("Adjust the amount of condition your crafted ammunition will have. (Game default = 20%)")]
+        [Description("Состояние крафтовых патронов. (Game default = 20%)")]
         [Slider(0, 100)]
         public int ammoCraft1 = 20;
 
         [Name("SA.GUNSMITH_AMMO_HARVEST", Localize = true)]
-        [Description("Adjust the bonus chance to harvest ammunition components. (Game default = 50%)")]
+        [Description("Бонус к шансу извлечения компонентов патронов. (Game default = 50%)")]
         [Slider(0, 100)]
         public int ammoHarvest1 = 50;
 
         [Name("SA.GUNSMITH_REPAIR_CON", Localize = true)]
-        [Description("Adjust the amount of condition your guns will gain when using a milling machine. (Game default = 40%)")]
+        [Description("Прирост состояния оружия при ремонте на фрезерном станке. (Game default = 40%)")]
         [Slider(0, 100)]
         public int repairCon1 = 40;
 
         [Name("SA.GUNSMITH_REPAIR_CHANCE", Localize = true)]
-        [Description("Adjust the bonus chance of milling repair success. (Game default = 50%)")]
+        [Description("Бонус к шансу успешного ремонта на станке. (Game default = 50%)")]
         [Slider(0, 100)]
         public int repairChance1 = 50;
 
         [Name("SA.GUNSMITH_L2", Localize = true)]
-        [Description("Show or hide level 2 skills")]
+        [Description("Показать или скрыть навыки 2-го уровня")]
         [Choice("+", "-")]
         public bool gunSmith2 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 15)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 15)")]
         [Slider(15, 1250)]
         public int smithTier2 = 15;
 
         [Name("SA.GUNSMITH_AMMO_CRAFT", Localize = true)]
-        [Description("Adjust the amount of condition your crafted ammunition will have. (Game default = 40%)")]
+        [Description("Состояние крафтовых патронов. (Game default = 40%)")]
         [Slider(0, 100)]
         public int ammoCraft2 = 40;
 
         [Name("SA.GUNSMITH_AMMO_HARVEST", Localize = true)]
-        [Description("Adjust the bonus chance to harvest ammunition components. (Game default = 60%)")]
+        [Description("Бонус к шансу извлечения компонентов патронов. (Game default = 60%)")]
         [Slider(0, 100)]
         public int ammoHarvest2 = 60;
 
         [Name("SA.GUNSMITH_REPAIR_CON", Localize = true)]
-        [Description("Adjust the amount of condition your guns will gain when using a milling machine. (Game default = 60%)")]
+        [Description("Прирост состояния оружия при ремонте на фрезерном станке. (Game default = 60%)")]
         [Slider(0, 100)]
         public int repairCon2 = 60;
 
         [Name("SA.GUNSMITH_REPAIR_CHANCE", Localize = true)]
-        [Description("Adjust the bonus chance of milling repair success. (Game default = 60%)")]
+        [Description("Бонус к шансу успешного ремонта на станке. (Game default = 60%)")]
         [Slider(0, 100)]
         public int repairChance2 = 60;
 
         [Name("SA.GUNSMITH_L3", Localize = true)]
-        [Description("Show or hide level 3 skills")]
+        [Description("Показать или скрыть навыки 3-го уровня")]
         [Choice("+", "-")]
         public bool gunSmith3 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 30)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 30)")]
         [Slider(30, 1250)]
         public int smithTier3 = 30;
 
         [Name("SA.GUNSMITH_AMMO_CRAFT", Localize = true)]
-        [Description("Adjust the amount of condition your crafted ammunition will have. (Game default = 60%)")]
+        [Description("Состояние крафтовых патронов. (Game default = 60%)")]
         [Slider(0, 100)]
         public int ammoCraft3 = 60;
 
         [Name("SA.GUNSMITH_AMMO_HARVEST", Localize = true)]
-        [Description("Adjust the bonus chance to harvest ammunition components. (Game default = 70%)")]
+        [Description("Бонус к шансу извлечения компонентов патронов. (Game default = 70%)")]
         [Slider(0, 100)]
         public int ammoHarvest3 = 70;
 
         [Name("SA.GUNSMITH_REPAIR_CON", Localize = true)]
-        [Description("Adjust the amount of condition your guns will gain when using a milling machine. (Game default = 80%)")]
+        [Description("Прирост состояния оружия при ремонте на фрезерном станке. (Game default = 80%)")]
         [Slider(0, 100)]
         public int repairCon3 = 80;
 
         [Name("SA.GUNSMITH_REPAIR_CHANCE", Localize = true)]
-        [Description("Adjust the bonus chance of milling repair success. (Game default = 75%)")]
+        [Description("Бонус к шансу успешного ремонта на станке. (Game default = 75%)")]
         [Slider(0, 100)]
         public int repairChance3 = 75;
 
         [Name("SA.GUNSMITH_L4", Localize = true)]
-        [Description("Show or hide level 4 skills")]
+        [Description("Показать или скрыть навыки 4-го уровня")]
         [Choice("+", "-")]
         public bool gunSmith4 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 50)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 50)")]
         [Slider(50, 1250)]
         public int smithTier4 = 50;
 
         [Name("SA.GUNSMITH_AMMO_CRAFT", Localize = true)]
-        [Description("Adjust the amount of condition your crafted ammunition will have. (Game default = 80%)")]
+        [Description("Состояние крафтовых патронов. (Game default = 80%)")]
         [Slider(0, 100)]
         public int ammoCraft4 = 80;
 
         [Name("SA.GUNSMITH_AMMO_HARVEST", Localize = true)]
-        [Description("Adjust the bonus chance to harvest ammunition components. (Game default = 80%)")]
+        [Description("Бонус к шансу извлечения компонентов патронов. (Game default = 80%)")]
         [Slider(0, 100)]
         public int ammoHarvest4 = 80;
 
         [Name("SA.GUNSMITH_REPAIR_CON", Localize = true)]
-        [Description("Adjust the amount of condition your guns will gain when using a milling machine. (Game default = 90%)")]
+        [Description("Прирост состояния оружия при ремонте на фрезерном станке. (Game default = 90%)")]
         [Slider(0, 100)]
         public int repairCon4 = 90;
 
         [Name("SA.GUNSMITH_REPAIR_CHANCE", Localize = true)]
-        [Description("Adjust the bonus chance of milling repair success. (Game default = 90%)")]
+        [Description("Бонус к шансу успешного ремонта на станке. (Game default = 90%)")]
         [Slider(0, 100)]
         public int repairChance4 = 90;
 
         [Name("SA.GUNSMITH_L5", Localize = true)]
-        [Description("Show or hide level 5 skills")]
+        [Description("Показать или скрыть навыки 5-го уровня")]
         [Choice("+", "-")]
         public bool gunSmith5 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 100)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 100)")]
         [Slider(100, 1250)]
         public int smithTier5 = 100;
 
         [Name("SA.GUNSMITH_AMMO_CRAFT", Localize = true)]
-        [Description("Adjust the amount of condition your crafted ammunition will have. (Game default = 100%)")]
+        [Description("Состояние крафтовых патронов. (Game default = 100%)")]
         [Slider(0, 100)]
         public int ammoCraft5 = 100;
 
         [Name("SA.GUNSMITH_AMMO_HARVEST", Localize = true)]
-        [Description("Adjust the bonus chance to harvest ammunition components. (Game default = 100%)")]
+        [Description("Бонус к шансу извлечения компонентов патронов. (Game default = 100%)")]
         [Slider(0, 100)]
         public int ammoHarvest5 = 100;
 
         [Name("SA.GUNSMITH_REPAIR_CON", Localize = true)]
-        [Description("Adjust the amount of condition your guns will gain when using a milling machine. (Game default = 100%)")]
+        [Description("Прирост состояния оружия при ремонте на фрезерном станке. (Game default = 100%)")]
         [Slider(0, 100)]
         public int repairCon5 = 100;
 
         [Name("SA.GUNSMITH_REPAIR_CHANCE", Localize = true)]
-        [Description("Adjust the bonus chance of milling repair success. (Game default = 100%)")]
+        [Description("Бонус к шансу успешного ремонта на станке. (Game default = 100%)")]
         [Slider(0, 100)]
         public int repairChance5 = 100;
 
@@ -760,127 +760,127 @@ namespace SkillAdjustment
         [Section("SA.SEC_ICEFISHING", Localize = true)]
 
         [Name("SA.FISH_TOGGLE", Localize = true)]
-        [Description("Show or hide Ice Fishing Skills. \n\nAll changes made in game require a game reload to take effect")]
+        [Description("Показать или скрыть навыки подлёдной рыбалки. \n\nВсе изменения вступают в силу после перезагрузки.")]
         [Choice("+", "-")]
         public bool iceFishing = false;
 
         [Name("SA.FISH_L1", Localize = true)]
-        [Description("Show or hide level 1 skills")]
+        [Description("Показать или скрыть навыки 1-го уровня")]
         [Choice("+", "-")]
         public bool iceFishing1 = false;
 
         [Name("SA.FISH_WEIGHT", Localize = true)]
-        [Description("Adjust the bonus weight of fish you catch. \n(Game default = 0%)")]
+        [Description("Бонус к весу пойманной рыбы. \n(Game default = 0%)")]
         [Slider(0, 200)]
         public int fishWeight1 = 0;
 
         [Name("SA.FISH_TIME", Localize = true)]
-        [Description("Reduce the amount of time it takes to catch fish. (Game default = 0%)")]
+        [Description("Сокращение времени поимки рыбы. (Game default = 0%)")]
         [Slider(0, 99)]
         public int fishingTime1 = 0;
 
         [Name("SA.FISH_LINE_BREAK", Localize = true)]
-        [Description("Adjust the chance that your line will break while fishing. (Game default = 12%)")]
+        [Description("Шанс обрыва лески во время рыбалки. (Game default = 12%)")]
         [Slider(0, 100)]
         public int lineBreak1 = 12;
 
         [Name("SA.FISH_L2", Localize = true)]
-        [Description("Show or hide level 2 skills")]
+        [Description("Показать или скрыть навыки 2-го уровня")]
         [Choice("+", "-")]
         public bool iceFishing2 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 10)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 10)")]
         [Slider(10, 500)]
         public int fishTier2 = 10;
 
         [Name("SA.FISH_WEIGHT", Localize = true)]
-        [Description("Adjust the bonus weight of fish you catch. \n(Game default = 0%)")]
+        [Description("Бонус к весу пойманной рыбы. \n(Game default = 0%)")]
         [Slider(0, 200)]
         public int fishWeight2 = 0;
 
         [Name("SA.FISH_TIME", Localize = true)]
-        [Description("Reduce the amount of time it takes to catch fish. (Game default = 5%)")]
+        [Description("Сокращение времени поимки рыбы. (Game default = 5%)")]
         [Slider(0, 50)]
         public int fishingTime2 = 5;
 
         [Name("SA.FISH_LINE_BREAK", Localize = true)]
-        [Description("Adjust the chance that your line will break while fishing. (Game default = 8%)")]
+        [Description("Шанс обрыва лески во время рыбалки. (Game default = 8%)")]
         [Slider(0, 100)]
         public int lineBreak2 = 8;
 
         [Name("SA.FISH_L3", Localize = true)]
-        [Description("Show or hide level 3 skills")]
+        [Description("Показать или скрыть навыки 3-го уровня")]
         [Choice("+", "-")]
         public bool iceFishing3 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 50)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 50)")]
         [Slider(50, 500)]
         public int fishTier3 = 50;
 
         [Name("SA.FISH_WEIGHT", Localize = true)]
-        [Description("Adjust the bonus weight of fish you catch. \n(Game default = 0%)")]
+        [Description("Бонус к весу пойманной рыбы. \n(Game default = 0%)")]
         [Slider(0, 200)]
         public int fishWeight3 = 0;
 
         [Name("SA.FISH_TIME", Localize = true)]
-        [Description("Reduce the amount of time it takes to catch fish. (Game default = 10%)")]
+        [Description("Сокращение времени поимки рыбы. (Game default = 10%)")]
         [Slider(0, 50)]
         public int fishingTime3 = 10;
 
         [Name("SA.FISH_LINE_BREAK", Localize = true)]
-        [Description("Adjust the chance that your line will break while fishing. (Game default = 5%)")]
+        [Description("Шанс обрыва лески во время рыбалки. (Game default = 5%)")]
         [Slider(0, 100)]
         public int lineBreak3 = 5;
 
         [Name("SA.FISH_L4", Localize = true)]
-        [Description("Show or hide level 4 skills")]
+        [Description("Показать или скрыть навыки 4-го уровня")]
         [Choice("+", "-")]
         public bool iceFishing4 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 150)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 150)")]
         [Slider(150, 750)]
         public int fishTier4 = 150;
 
         [Name("SA.FISH_WEIGHT", Localize = true)]
-        [Description("Adjust the bonus weight of fish you catch. \n(Game default = 10%)")]
+        [Description("Бонус к весу пойманной рыбы. \n(Game default = 10%)")]
         [Slider(0, 200)]
         public int fishWeight4 = 10;
 
         [Name("SA.FISH_TIME", Localize = true)]
-        [Description("Reduce the amount of time it takes to catch fish. (Game default = 20%)")]
+        [Description("Сокращение времени поимки рыбы. (Game default = 20%)")]
         [Slider(0, 50)]
         public int fishingTime4 = 20;
 
         [Name("SA.FISH_LINE_BREAK", Localize = true)]
-        [Description("Adjust the chance that your line will break while fishing. (Game default = 3%)")]
+        [Description("Шанс обрыва лески во время рыбалки. (Game default = 3%)")]
         [Slider(0, 100)]
         public int lineBreak4 = 3;
 
         [Name("SA.FISH_L5", Localize = true)]
-        [Description("Show or hide level 5 skills")]
+        [Description("Показать или скрыть навыки 5-го уровня")]
         [Choice("+", "-")]
         public bool iceFishing5 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 250)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 250)")]
         [Slider(250, 1250)]
         public int fishTier5 = 250;
 
         [Name("SA.FISH_WEIGHT", Localize = true)]
-        [Description("Adjust the bonus weight of fish you catch. \n(Game default = 25%)")]
+        [Description("Бонус к весу пойманной рыбы. \n(Game default = 25%)")]
         [Slider(0, 200)]
         public int fishWeight5 = 25;
 
         [Name("SA.FISH_TIME", Localize = true)]
-        [Description("Reduce the amount of time it takes to catch fish. (Game default = 30%)")]
+        [Description("Сокращение времени поимки рыбы. (Game default = 30%)")]
         [Slider(0, 50)]
         public int fishingTime5 = 30;
 
         [Name("SA.FISH_LINE_BREAK", Localize = true)]
-        [Description("Adjust the chance that your line will break while fishing. (Game default = 1%)")]
+        [Description("Шанс обрыва лески во время рыбалки. (Game default = 1%)")]
         [Slider(0, 100)]
         public int lineBreak5 = 1;
 
@@ -890,152 +890,152 @@ namespace SkillAdjustment
         [Section("SA.SEC_MENDING", Localize = true)]
 
         [Name("SA.MEND_TOGGLE", Localize = true)]
-        [Description("Show or hide Mending Skills. \n\nAll changes made in game require a game reload to take effect")]
+        [Description("Показать или скрыть навыки починки одежды. \n\nВсе изменения вступают в силу после перезагрузки.")]
         [Choice("+", "-")]
         public bool mending = false;
 
         [Name("SA.MEND_L1", Localize = true)]
-        [Description("Show or hide level 1 skills")]
+        [Description("Показать или скрыть навыки 1-го уровня")]
         [Choice("+", "-")]
         public bool mending1 = false;
 
         [Name("SA.MEND_SUCCESS", Localize = true)]
-        [Description("Adjust the chance of success to repair clothing. (Game default = 50%)")]
+        [Description("Шанс успешной починки одежды. (Game default = 50%)")]
         [Slider(0, 100)]
         public int mendingSuccessChance1 = 50;
 
         [Name("SA.MEND_BONUS_CON", Localize = true)]
-        [Description("Adjust the bonus to extra condition gained to repaired clothing. (Game default = 0%)")]
+        [Description("Бонус к состоянию починенной одежды. (Game default = 0%)")]
         [Slider(0, 200)]
         public int mendingConditionBonus1 = 0;
 
         [Name("SA.MEND_REPAIR_TIME", Localize = true)]
-        [Description("Reduce the amount of time it takes to repair clothing. (Game default = 0%)")]
+        [Description("Сокращение времени починки одежды. (Game default = 0%)")]
         [Slider(0, 99)]
         public int mendingRepairTimeReduced1 = 0;
 
         [Name("SA.MEND_SEWING_KIT", Localize = true)]
-        [Description("Reduce the amount of condition sewing kits lose after each use. (Game default = 0%)")]
+        [Description("Снижение износа швейного набора за каждое использование. (Game default = 0%)")]
         [Slider(0, 100)]
         public int SewingKitDegradeDecrease1 = 0;
 
         [Name("SA.MEND_L2", Localize = true)]
-        [Description("Show or hide level 2 skills")]
+        [Description("Показать или скрыть навыки 2-го уровня")]
         [Choice("+", "-")]
         public bool mending2 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 25)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 25)")]
         [Slider(15, 1750)]
         public int mendTier2 = 25;
 
         [Name("SA.MEND_SUCCESS", Localize = true)]
-        [Description("Adjust the chance of success to repair clothing. (Game default = 65%)")]
+        [Description("Шанс успешной починки одежды. (Game default = 65%)")]
         [Slider(0, 100)]
         public int mendingSuccessChance2 = 65;
 
         [Name("SA.MEND_BONUS_CON", Localize = true)]
-        [Description("Adjust the bonus to extra condition gained to repaired clothing. (Game default = 0%)")]
+        [Description("Бонус к состоянию починенной одежды. (Game default = 0%)")]
         [Slider(0, 200)]
         public int mendingConditionBonus2 = 0;
 
         [Name("SA.MEND_REPAIR_TIME", Localize = true)]
-        [Description("Reduce the amount of time it takes to repair clothing. (Game default = 10%)")]
+        [Description("Сокращение времени починки одежды. (Game default = 10%)")]
         [Slider(0, 99)]
         public int mendingRepairTimeReduced2 = 10;
 
         [Name("SA.MEND_SEWING_KIT", Localize = true)]
-        [Description("Reduce the amount of condition sewing kits lose after each use. (Game default = 0%)")]
+        [Description("Снижение износа швейного набора за каждое использование. (Game default = 0%)")]
         [Slider(0, 100)]
         public int SewingKitDegradeDecrease2 = 0;
 
         [Name("SA.MEND_L3", Localize = true)]
-        [Description("Show or hide level 3 skills")]
+        [Description("Показать или скрыть навыки 3-го уровня")]
         [Choice("+", "-")]
         public bool mending3 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 75)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 75)")]
         [Slider(15, 1750)]
         public int mendTier3 = 75;
 
         [Name("SA.MEND_SUCCESS", Localize = true)]
-        [Description("Adjust the chance of success to repair clothing. (Game default = 75%)")]
+        [Description("Шанс успешной починки одежды. (Game default = 75%)")]
         [Slider(0, 100)]
         public int mendingSuccessChance3 = 75;
 
         [Name("SA.MEND_BONUS_CON", Localize = true)]
-        [Description("Adjust the bonus to extra condition gained to repaired clothing. (Game default = 10%)")]
+        [Description("Бонус к состоянию починенной одежды. (Game default = 10%)")]
         [Slider(0, 200)]
         public int mendingConditionBonus3 = 10;
 
         [Name("SA.MEND_REPAIR_TIME", Localize = true)]
-        [Description("Reduce the amount of time it takes to repair clothing. (Game default = 15%)")]
+        [Description("Сокращение времени починки одежды. (Game default = 15%)")]
         [Slider(0, 99)]
         public int mendingRepairTimeReduced3 = 15;
 
         [Name("SA.MEND_SEWING_KIT", Localize = true)]
-        [Description("Reduce the amount of condition sewing kits lose after each use. (Game default = 10%)")]
+        [Description("Снижение износа швейного набора за каждое использование. (Game default = 10%)")]
         [Slider(0, 100)]
         public int SewingKitDegradeDecrease3 = 10;
 
         [Name("SA.MEND_L4", Localize = true)]
-        [Description("Show or hide level 4 skills")]
+        [Description("Показать или скрыть навыки 4-го уровня")]
         [Choice("+", "-")]
         public bool mending4 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 150)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 150)")]
         [Slider(150, 1750)]
         public int mendTier4 = 150;
 
         [Name("SA.MEND_SUCCESS", Localize = true)]
-        [Description("Adjust the chance of success to repair clothing. (Game default = 85%)")]
+        [Description("Шанс успешной починки одежды. (Game default = 85%)")]
         [Slider(0, 100)]
         public int mendingSuccessChance4 = 85;
 
         [Name("SA.MEND_BONUS_CON", Localize = true)]
-        [Description("Adjust the bonus to extra condition gained to repaired clothing. (Game default = 15%)")]
+        [Description("Бонус к состоянию починенной одежды. (Game default = 15%)")]
         [Slider(0, 200)]
         public int mendingConditionBonus4 = 15;
 
         [Name("SA.MEND_REPAIR_TIME", Localize = true)]
-        [Description("Reduce the amount of time it takes to repair clothing. (Game default = 25%)")]
+        [Description("Сокращение времени починки одежды. (Game default = 25%)")]
         [Slider(0, 99)]
         public int mendingRepairTimeReduced4 = 25;
 
         [Name("SA.MEND_SEWING_KIT", Localize = true)]
-        [Description("Reduce the amount of condition sewing kits lose after each use. (Game default = 25%)")]
+        [Description("Снижение износа швейного набора за каждое использование. (Game default = 25%)")]
         [Slider(0, 100)]
         public int SewingKitDegradeDecrease4 = 25;
 
         [Name("SA.MEND_L5", Localize = true)]
-        [Description("Show or hide level 5 skills")]
+        [Description("Показать или скрыть навыки 5-го уровня")]
         [Choice("+", "-")]
         public bool mending5 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 350)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 350)")]
         [Slider(350, 1750)]
         public int mendTier5 = 350;
 
         [Name("SA.MEND_SUCCESS", Localize = true)]
-        [Description("Adjust the chance of success to repair clothing. (Game default = 100%)")]
+        [Description("Шанс успешной починки одежды. (Game default = 100%)")]
         [Slider(0, 100)]
         public int mendingSuccessChance5 = 100;
 
         [Name("SA.MEND_BONUS_CON", Localize = true)]
-        [Description("Adjust the bonus to extra condition gained to repaired clothing. (Game default = 25%)")]
+        [Description("Бонус к состоянию починенной одежды. (Game default = 25%)")]
         [Slider(0, 200)]
         public int mendingConditionBonus5 = 25;
 
         [Name("SA.MEND_REPAIR_TIME", Localize = true)]
-        [Description("Reduce the amount of time it takes to repair clothing. (Game default = 40%)")]
+        [Description("Сокращение времени починки одежды. (Game default = 40%)")]
         [Slider(0, 99)]
         public int mendingRepairTimeReduced5 = 40;
 
         [Name("SA.MEND_SEWING_KIT", Localize = true)]
-        [Description("Reduce the amount of condition sewing kits lose after each use. (Game default = 35%)")]
+        [Description("Снижение износа швейного набора за каждое использование. (Game default = 35%)")]
         [Slider(0, 100)]
         public int SewingKitDegradeDecrease5 = 35;
 
@@ -1045,227 +1045,227 @@ namespace SkillAdjustment
         [Section("SA.SEC_REVOLVER", Localize = true)]
 
         [Name("SA.REVOLVER_TOGGLE", Localize = true)]
-        [Description("Show or hide Revolver Skills. \n\nAll changes made in game require a game reload to take effect")]
+        [Description("Показать или скрыть навыки стрельбы из револьвера. \n\nВсе изменения вступают в силу после перезагрузки.")]
         [Choice("+", "-")]
         public bool revolver = false;
 
         [Name("SA.REVOLVER_L1", Localize = true)]
-        [Description("Show or hide level 1 skills")]
+        [Description("Показать или скрыть навыки 1-го уровня")]
         [Choice("+", "-")]
         public bool revolver1 = false;
 
         [Name("SA.GUN_DEGRADE_USE", Localize = true)]
-        [Description("Reduce the amount of condition revolvers lose after each use. (Game default = 0%)")]
+        [Description("Снижение износа револьвера за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int revolverDegradeOnUse1 = 0;
 
         [Name("SA.GUN_AIM_ASSIST", Localize = true)]
-        [Description("Set aim assist angle degrees. (Game default = 0)")]
+        [Description("Угол помощи прицеливания (градусы). (Game default = 0)")]
         [Slider(0, 100)]
         public int revolverAim1 = 0;
 
         [Name("SA.REVOLVER_RECOIL", Localize = true)]
-        [Description("Adjust recoil compensation. (Game default = 0%)")]
+        [Description("Настройка компенсации отдачи. (Game default = 0%)")]
         [Slider(0, 100)]
         public int revolverRecoil1 = 0;
 
         [Name("SA.REVOLVER_STRUGGLE", Localize = true)]
-        [Description("Adjust how effective a revolver is during a struggle. (Game default = 0%)")]
+        [Description("Эффективность револьвера в схватке. (Game default = 0%)")]
         [Slider(0, 200)]
         public int revolverStruggleBonus1 = 0;
 
         [Name("SA.GUN_REPAIR_BONUS", Localize = true)]
-        [Description("Adjust the bonus to extra condition recieved from repairing. (Game default = 0)")]
+        [Description("Бонус к состоянию оружия после ремонта. (Game default = 0)")]
         [Slider(0, 100)]
         public int revolverRepairBonus1 = 0;
 
         [Name("SA.GUN_DAMAGE", Localize = true)]
-        [Description("Adjust damage bonus. (Game default = 0%)")]
+        [Description("Бонус урона. (Game default = 0%)")]
         [Slider(0, 200)]
         public int revolverDamage1 = 0;
 
         [Name("SA.GUN_CRITICAL", Localize = true)]
-        [Description("Adjust critical hit chance. (Game default = 0%)")]
+        [Description("Настройка шанса крит. попадания. (Game default = 0%)")]
         [Slider(0, 100)]
         public int revolverCritical1 = 0;
 
         [Name("SA.REVOLVER_L2", Localize = true)]
-        [Description("Show or hide level 2 skills")]
+        [Description("Показать или скрыть навыки 2-го уровня")]
         [Choice("+", "-")]
         public bool revolver2 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 10)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 10)")]
         [Slider(10, 500)]
         public int revolverTier2 = 10;
 
         [Name("SA.GUN_DEGRADE_USE", Localize = true)]
-        [Description("Reduce the amount of condition revolvers lose after each use. (Game default = 0%)")]
+        [Description("Снижение износа револьвера за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int revolverDegradeOnUse2 = 0;
 
         [Name("SA.GUN_AIM_ASSIST", Localize = true)]
-        [Description("Set aim assist angle degrees. (Game default = 0)")]
+        [Description("Угол помощи прицеливания (градусы). (Game default = 0)")]
         [Slider(0, 100)]
         public int revolverAim2 = 0;
 
         [Name("SA.REVOLVER_RECOIL", Localize = true)]
-        [Description("Increase recoil compensation. (Game default = 25%)")]
+        [Description("Увеличение компенсации отдачи. (Game default = 25%)")]
         [Slider(0, 100)]
         public int revolverRecoil2 = 25;
 
         [Name("SA.REVOLVER_STRUGGLE", Localize = true)]
-        [Description("Adjust how effective a revolver is during a struggle. (Game default = 0%)")]
+        [Description("Эффективность револьвера в схватке. (Game default = 0%)")]
         [Slider(0, 200)]
         public int revolverStruggleBonus2 = 0;
 
         [Name("SA.GUN_REPAIR_BONUS", Localize = true)]
-        [Description("Adjust the bonus to extra condition recieved from repairing. (Game default = +2)")]
+        [Description("Бонус к состоянию оружия после ремонта. (Game default = +2)")]
         [Slider(0, 100)]
         public int revolverRepairBonus2 = 2;
 
         [Name("SA.GUN_DAMAGE", Localize = true)]
-        [Description("Adjust damage bonus. (Game default = 0%)")]
+        [Description("Бонус урона. (Game default = 0%)")]
         [Slider(0, 200)]
         public int revolverDamage2 = 0;
 
         [Name("SA.GUN_CRITICAL", Localize = true)]
-        [Description("Adjust critical hit chance. (Game default = 0%)")]
+        [Description("Настройка шанса крит. попадания. (Game default = 0%)")]
         [Slider(0, 100)]
         public int revolverCritical2 = 0;
 
         [Name("SA.REVOLVER_L3", Localize = true)]
-        [Description("Show or hide level 3 skills")]
+        [Description("Показать или скрыть навыки 3-го уровня")]
         [Choice("+", "-")]
         public bool revolver3 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 25)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 25)")]
         [Slider(25, 500)]
         public int revolverTier3 = 25;
 
         [Name("SA.GUN_DEGRADE_USE", Localize = true)]
-        [Description("Reduce the amount of condition revolvers lose after each use. (Game default = 0%)")]
+        [Description("Снижение износа револьвера за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int revolverDegradeOnUse3 = 0;
 
         [Name("SA.GUN_AIM_ASSIST", Localize = true)]
-        [Description("Set aim assist angle degrees. (Game default = 0)")]
+        [Description("Угол помощи прицеливания (градусы). (Game default = 0)")]
         [Slider(0, 100)]
         public int revolverAim3 = 0;
 
         [Name("SA.REVOLVER_RECOIL", Localize = true)]
-        [Description("Increase recoil compensation. (Game default = 35%)")]
+        [Description("Увеличение компенсации отдачи. (Game default = 35%)")]
         [Slider(0, 100)]
         public int revolverRecoil3 = 35;
 
         [Name("SA.REVOLVER_STRUGGLE", Localize = true)]
-        [Description("Adjust how effective a revolver is during a struggle. (Game default = 10%)")]
+        [Description("Эффективность револьвера в схватке. (Game default = 10%)")]
         [Slider(0, 200)]
         public int revolverStruggleBonus3 = 10;
 
         [Name("SA.GUN_REPAIR_BONUS", Localize = true)]
-        [Description("Adjust the bonus to extra condition recieved from repairing. (Game default = +3)")]
+        [Description("Бонус к состоянию оружия после ремонта. (Game default = +3)")]
         [Slider(0, 100)]
         public int revolverRepairBonus3 = 3;
 
         [Name("SA.GUN_DAMAGE", Localize = true)]
-        [Description("Adjust damage bonus. (Game default = 0%)")]
+        [Description("Бонус урона. (Game default = 0%)")]
         [Slider(0, 200)]
         public int revolverDamage3 = 0;
 
         [Name("SA.GUN_CRITICAL", Localize = true)]
-        [Description("Adjust critical hit chance. (Game default = 0%)")]
+        [Description("Настройка шанса крит. попадания. (Game default = 0%)")]
         [Slider(0, 100)]
         public int revolverCritical3 = 0;
 
         [Name("SA.REVOLVER_L4", Localize = true)]
-        [Description("Show or hide level 4 skills")]
+        [Description("Показать или скрыть навыки 4-го уровня")]
         [Choice("+", "-")]
         public bool revolver4 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 50)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 50)")]
         [Slider(50, 500)]
         public int revolverTier4 = 50;
 
         [Name("SA.GUN_DEGRADE_USE", Localize = true)]
-        [Description("Reduce the amount of condition revolvers lose after each use. (Game default = 0%)")]
+        [Description("Снижение износа револьвера за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int revolverDegradeOnUse4 = 0;
 
         [Name("SA.GUN_AIM_ASSIST", Localize = true)]
-        [Description("Set aim assist angle degrees. (Game default = 25)")]
+        [Description("Угол помощи прицеливания (градусы). (Game default = 25)")]
         [Slider(0, 100)]
         public int revolverAim4 = 25;
 
         [Name("SA.REVOLVER_RECOIL", Localize = true)]
-        [Description("Increase recoil compensation. (Game default = 50%)")]
+        [Description("Увеличение компенсации отдачи. (Game default = 50%)")]
         [Slider(0, 100)]
         public int revolverRecoil4 = 50;
 
         [Name("SA.REVOLVER_STRUGGLE", Localize = true)]
-        [Description("Adjust how effective a revolver is during a struggle. (Game default = 20%)")]
+        [Description("Эффективность револьвера в схватке. (Game default = 20%)")]
         [Slider(0, 200)]
         public int revolverStruggleBonus4 = 20;
 
         [Name("SA.GUN_REPAIR_BONUS", Localize = true)]
-        [Description("Adjust the bonus to extra condition recieved from repairing. (Game default = +4)")]
+        [Description("Бонус к состоянию оружия после ремонта. (Game default = +4)")]
         [Slider(0, 100)]
         public int revolverRepairBonus4 = 4;
 
         [Name("SA.GUN_DAMAGE", Localize = true)]
-        [Description("Adjust damage bonus. (Game default = 0%)")]
+        [Description("Бонус урона. (Game default = 0%)")]
         [Slider(0, 200)]
         public int revolverDamage4 = 0;
 
         [Name("SA.GUN_CRITICAL", Localize = true)]
-        [Description("Adjust critical hit chance. (Game default = 0%)")]
+        [Description("Настройка шанса крит. попадания. (Game default = 0%)")]
         [Slider(0, 100)]
         public int revolverCritical4 = 0;
 
         [Name("SA.REVOLVER_L5", Localize = true)]
-        [Description("Show or hide level 5 skills")]
+        [Description("Показать или скрыть навыки 5-го уровня")]
         [Choice("+", "-")]
         public bool revolver5 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 100)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 100)")]
         [Slider(100, 500)]
         public int revolverTier5 = 100;
 
         [Name("SA.GUN_DEGRADE_USE", Localize = true)]
-        [Description("Reduce the amount of condition revolvers lose after each use. (Game default = 50%)")]
+        [Description("Снижение износа револьвера за каждый выстрел. (Game default = 50%)")]
         [Slider(0, 100)]
         public int revolverDegradeOnUse5 = 50;
 
         [Name("SA.GUN_AIM_ASSIST", Localize = true)]
-        [Description("Set aim assist angle degrees. (Game default = 50)")]
+        [Description("Угол помощи прицеливания (градусы). (Game default = 50)")]
         [Slider(0, 100)]
         public int revolverAim5 = 50;
 
         [Name("SA.REVOLVER_RECOIL", Localize = true)]
-        [Description("Increase recoil compensation. (Game default = 70%)")]
+        [Description("Увеличение компенсации отдачи. (Game default = 70%)")]
         [Slider(0, 100)]
         public int revolverRecoil5 = 70;
 
         [Name("SA.REVOLVER_STRUGGLE", Localize = true)]
-        [Description("Adjust how effective a revolver is during a struggle. (Game default = 30%)")]
+        [Description("Эффективность револьвера в схватке. (Game default = 30%)")]
         [Slider(0, 200)]
         public int revolverStruggleBonus5 = 30;
 
         [Name("SA.GUN_REPAIR_BONUS", Localize = true)]
-        [Description("Adjust the bonus to extra condition recieved from repairing. (Game default = +5)")]
+        [Description("Бонус к состоянию оружия после ремонта. (Game default = +5)")]
         [Slider(0, 100)]
         public int revolverRepairBonus5 = 5;
 
         [Name("SA.GUN_DAMAGE", Localize = true)]
-        [Description("Adjust damage bonus. (Game default = 0%)")]
+        [Description("Бонус урона. (Game default = 0%)")]
         [Slider(0, 200)]
         public int revolverDamage5 = 0;
 
         [Name("SA.GUN_CRITICAL", Localize = true)]
-        [Description("Adjust critical hit chance. (Game default = 0%)")]
+        [Description("Настройка шанса крит. попадания. (Game default = 0%)")]
         [Slider(0, 100)]
         public int revolverCritical5 = 0;
 
@@ -1275,252 +1275,252 @@ namespace SkillAdjustment
         [Section("SA.SEC_RIFLE", Localize = true)]
 
         [Name("SA.RIFLE_TOGGLE", Localize = true)]
-        [Description("Show or hide Rifle Skills. \n\nAll changes made in game require a game reload to take effect")]
+        [Description("Показать или скрыть навыки стрельбы из винтовки. \n\nВсе изменения вступают в силу после перезагрузки.")]
         [Choice("+", "-")]
         public bool rifle = false;
 
         [Name("SA.RIFLE_L1", Localize = true)]
-        [Description("Show or hide level 1 skills")]
+        [Description("Показать или скрыть навыки 1-го уровня")]
         [Choice("+", "-")]
         public bool rifle1 = false;
 
         [Name("SA.RIFLE_CRITICAL", Localize = true)]
-        [Description("Adjust critical Hit chance. \n(Game default = 0%)")]
+        [Description("Шанс критического попадания. \n(Game default = 0%)")]
         [Slider(0, 100)]
         public int rifleCritical1 = 0;
 
         [Name("SA.GUN_REPAIR_BONUS", Localize = true)]
-        [Description("Adjust the amount of extra condition a rifle will recieve from repairing. (Game default = 0%)")]
+        [Description("Прирост состояния винтовки после ремонта. (Game default = 0%)")]
         [Slider(0, 100)]
         public int rifleRepairBonus1 = 0;
 
         [Name("SA.RIFLE_ACCURACY", Localize = true)]
-        [Description("Adjust the bonus to accuracy with rifles. \n(Game default = 0%)")]
+        [Description("Бонус к точности стрельбы из винтовки. \n(Game default = 0%)")]
         [Slider(0, 100)]
         public int rifleAccuracyRange1 = 0;
 
         [Name("SA.GUN_DAMAGE", Localize = true)]
-        [Description("Adjust damage bonus. (Game default = 0%)")]
+        [Description("Бонус урона. (Game default = 0%)")]
         [Slider(0, 200)]
         public int rifleDamage1 = 0;
 
         [Name("SA.GUN_DEGRADE_USE", Localize = true)]
-        [Description("Reduce the amount of condition rifles lose after each use. (Game default = 0%)")]
+        [Description("Снижение износа винтовки за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int rifleLessDegradeOnUse1 = 0;
 
         [Name("SA.GUN_AIM_ASSIST", Localize = true)]
-        [Description("Adjust the bonus to aim assist. (Game default = 0.0)")]
+        [Description("Бонус к помощи прицеливания. (Game default = 0.0)")]
         [Slider(0.00f, 1.00f, NumberFormat = "{0:#.00}")]
         public float rifleAimAssist1 = 0.00f;
 
         [Name("SA.RIFLE_EFFECTIVE_RANGE", Localize = true)]
-        [Description("Adjust the effective range of rifles. \n(Game default = 75)")]
+        [Description("Эффективная дальность стрельбы из винтовки. \n(Game default = 75)")]
         [Slider(75, 350)]
         public int rifleEffectiveRange1 = 75;
 
         [Name("SA.RIFLE_STABILITY", Localize = true)]
-        [Description("Adjust the bonus to stability. (Game default = 0)")]
+        [Description("Бонус к стабилизации прицела. (Game default = 0)")]
         [Slider(0, 100)]
         public int rifleStabilityBonus1 = 0;
 
         [Name("SA.RIFLE_L2", Localize = true)]
-        [Description("Show or hide level 2 skills")]
+        [Description("Показать или скрыть навыки 2-го уровня")]
         [Choice("+", "-")]
         public bool rifle2 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 10)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 10)")]
         [Slider(10, 500)]
         public int rifleTier2 = 10;
 
         [Name("SA.RIFLE_CRITICAL", Localize = true)]
-        [Description("Adjust critical Hit chance. \n(Game default = 10%)")]
+        [Description("Шанс критического попадания. \n(Game default = 10%)")]
         [Slider(0, 100)]
         public int rifleCritical2 = 10;
 
         [Name("SA.GUN_REPAIR_BONUS", Localize = true)]
-        [Description("Adjust the amount of extra condition a rifle will recieve from repairing. (Game default = 2%)")]
+        [Description("Прирост состояния винтовки после ремонта. (Game default = 2%)")]
         [Slider(0, 100)]
         public int rifleRepairBonus2 = 2;
 
         [Name("SA.RIFLE_ACCURACY", Localize = true)]
-        [Description("Adjust the bonus to accuracy with rifles. \n(Game default = 0%)")]
+        [Description("Бонус к точности стрельбы из винтовки. \n(Game default = 0%)")]
         [Slider(0, 100)]
         public int rifleAccuracyRange2 = 0;
 
         [Name("SA.GUN_DAMAGE", Localize = true)]
-        [Description("Adjust damage bonus. (Game default = 0%)")]
+        [Description("Бонус урона. (Game default = 0%)")]
         [Slider(0, 200)]
         public int rifleDamage2 = 0;
 
         [Name("SA.GUN_DEGRADE_USE", Localize = true)]
-        [Description("Reduce the amount of condition rifles lose after each use. (Game default = 0%)")]
+        [Description("Снижение износа винтовки за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int rifleLessDegradeOnUse2 = 0;
 
         [Name("SA.GUN_AIM_ASSIST", Localize = true)]
-        [Description("Adjust the bonus to aim assist. (Game default = 0.2)")]
+        [Description("Бонус к помощи прицеливания. (Game default = 0.2)")]
         [Slider(0.00f, 1.00f, NumberFormat = "{0:#.00}")]
         public float rifleAimAssist2 = 0.20f;
 
         [Name("SA.RIFLE_EFFECTIVE_RANGE", Localize = true)]
-        [Description("Adjust the effective range of rifles. \n(Game default = 90)")]
+        [Description("Эффективная дальность стрельбы из винтовки. \n(Game default = 90)")]
         [Slider(0, 350)]
         public int rifleEffectiveRange2 = 90;
 
         [Name("SA.RIFLE_STABILITY", Localize = true)]
-        [Description("Adjust the bonus to stability. (Game default = 10)")]
+        [Description("Бонус к стабилизации прицела. (Game default = 10)")]
         [Slider(0, 100)]
         public int rifleStabilityBonus2 = 10;
 
         [Name("SA.RIFLE_L3", Localize = true)]
-        [Description("Show or hide level 3 skills")]
+        [Description("Показать или скрыть навыки 3-го уровня")]
         [Choice("+", "-")]
         public bool rifle3 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 25)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 25)")]
         [Slider(25, 500)]
         public int rifleTier3 = 25;
 
         [Name("SA.RIFLE_CRITICAL", Localize = true)]
-        [Description("Adjust critical Hit chance. \n(Game default = 15%)")]
+        [Description("Шанс критического попадания. \n(Game default = 15%)")]
         [Slider(0, 100)]
         public int rifleCritical3 = 15;
 
         [Name("SA.GUN_REPAIR_BONUS", Localize = true)]
-        [Description("Adjust the amount of extra condition a rifle will recieve from repairing. (Game default = 2%)")]
+        [Description("Прирост состояния винтовки после ремонта. (Game default = 2%)")]
         [Slider(0, 100)]
         public int rifleRepairBonus3 = 2;
 
         [Name("SA.RIFLE_ACCURACY", Localize = true)]
-        [Description("Adjust the bonus to accuracy with rifles. \n(Game default = 20%)")]
+        [Description("Бонус к точности стрельбы из винтовки. \n(Game default = 20%)")]
         [Slider(0, 100)]
         public int rifleAccuracyRange3 = 20;
 
         [Name("SA.GUN_DAMAGE", Localize = true)]
-        [Description("Adjust damage bonus. (Game default = 0%)")]
+        [Description("Бонус урона. (Game default = 0%)")]
         [Slider(0, 200)]
         public int rifleDamage3 = 0;
 
         [Name("SA.GUN_DEGRADE_USE", Localize = true)]
-        [Description("Reduce the amount of condition rifles lose after each use. (Game default = 0%)")]
+        [Description("Снижение износа винтовки за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int rifleLessDegradeOnUse3 = 0;
 
         [Name("SA.GUN_AIM_ASSIST", Localize = true)]
-        [Description("Adjust the bonus to aim assist. (Game default = 0.35)")]
+        [Description("Бонус к помощи прицеливания. (Game default = 0.35)")]
         [Slider(0.00f, 1.00f, NumberFormat = "{0:#.00}")]
         public float rifleAimAssist3 = 0.35f;
 
         [Name("SA.RIFLE_EFFECTIVE_RANGE", Localize = true)]
-        [Description("Adjust the effective range of rifles. \n(Game default = 110)")]
+        [Description("Эффективная дальность стрельбы из винтовки. \n(Game default = 110)")]
         [Slider(0, 350)]
         public int rifleEffectiveRange3 = 110;
 
         [Name("SA.RIFLE_STABILITY", Localize = true)]
-        [Description("Adjust the bonus to stability. (Game default = 20)")]
+        [Description("Бонус к стабилизации прицела. (Game default = 20)")]
         [Slider(0, 100)]
         public int rifleStabilityBonus3 = 20;
 
         [Name("SA.RIFLE_L4", Localize = true)]
-        [Description("Show or hide level 4 skills")]
+        [Description("Показать или скрыть навыки 4-го уровня")]
         [Choice("+", "-")]
         public bool rifle4 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 50)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 50)")]
         [Slider(50, 500)]
         public int rifleTier4 = 50;
 
         [Name("SA.RIFLE_CRITICAL", Localize = true)]
-        [Description("Adjust critical Hit chance. \n(Game default = 20%)")]
+        [Description("Шанс критического попадания. \n(Game default = 20%)")]
         [Slider(0, 100)]
         public int rifleCritical4 = 20;
 
         [Name("SA.GUN_REPAIR_BONUS", Localize = true)]
-        [Description("Adjust the amount of extra condition a rifle will recieve from repairing. (Game default = 2%)")]
+        [Description("Прирост состояния винтовки после ремонта. (Game default = 2%)")]
         [Slider(0, 100)]
         public int rifleRepairBonus4 = 2;
 
         [Name("SA.RIFLE_ACCURACY", Localize = true)]
-        [Description("Adjust the bonus to accuracy with rifles. \n(Game default = 30%)")]
+        [Description("Бонус к точности стрельбы из винтовки. \n(Game default = 30%)")]
         [Slider(0, 100)]
         public int rifleAccuracyRange4 = 30;
 
         [Name("SA.GUN_DAMAGE", Localize = true)]
-        [Description("Adjust damage bonus. (Game default = 10%)")]
+        [Description("Бонус урона. (Game default = 10%)")]
         [Slider(0, 200)]
         public int rifleDamage4 = 10;
 
         [Name("SA.GUN_DEGRADE_USE", Localize = true)]
-        [Description("Reduce the amount of condition rifles lose after each use. (Game default = 0%)")]
+        [Description("Снижение износа винтовки за каждый выстрел. (Game default = 0%)")]
         [Slider(0, 100)]
         public int rifleLessDegradeOnUse4 = 0;
 
         [Name("SA.GUN_AIM_ASSIST", Localize = true)]
-        [Description("Adjust the bonus to aim assist. (Game default = 0.5)")]
+        [Description("Бонус к помощи прицеливания. (Game default = 0.5)")]
         [Slider(0.00f, 1.00f, NumberFormat = "{0:#.00}")]
         public float rifleAimAssist4 = 0.50f;
 
         [Name("SA.RIFLE_EFFECTIVE_RANGE", Localize = true)]
-        [Description("Adjust the effective range of rifles. \n(Game default = 150)")]
+        [Description("Эффективная дальность стрельбы из винтовки. \n(Game default = 150)")]
         [Slider(0, 350)]
         public int rifleEffectiveRange4 = 150;
 
         [Name("SA.RIFLE_STABILITY", Localize = true)]
-        [Description("Adjust the bonus to stability. (Game default = 30)")]
+        [Description("Бонус к стабилизации прицела. (Game default = 30)")]
         [Slider(0, 100)]
         public int rifleStabilityBonus4 = 30;
 
         [Name("SA.RIFLE_L5", Localize = true)]
-        [Description("Show or hide level 5 skills")]
+        [Description("Показать или скрыть навыки 5-го уровня")]
         [Choice("+", "-")]
         public bool rifle5 = false;
 
         [Name("SA.XP_LEVELUP", Localize = true)]
-        [Description("Set the number of skill points needed to level up to next tier. (Game default = 100)")]
+        [Description("Кол-во очков навыка для перехода на следующий уровень. (Game default = 100)")]
         [Slider(100, 500)]
         public int rifleTier5 = 100;
 
         [Name("SA.RIFLE_CRITICAL", Localize = true)]
-        [Description("Adjust critical Hit chance. \n(Game default = 30%)")]
+        [Description("Шанс критического попадания. \n(Game default = 30%)")]
         [Slider(0, 100)]
         public int rifleCritical5 = 30;
 
         [Name("SA.GUN_REPAIR_BONUS", Localize = true)]
-        [Description("Adjust the amount of extra condition a rifle will recieve from repairing. (Game default = 5%)")]
+        [Description("Прирост состояния винтовки после ремонта. (Game default = 5%)")]
         [Slider(0, 100)]
         public int rifleRepairBonus5 = 5;
 
         [Name("SA.RIFLE_ACCURACY", Localize = true)]
-        [Description("Adjust the bonus to accuracy with rifles. \n(Game default = 30%)")]
+        [Description("Бонус к точности стрельбы из винтовки. \n(Game default = 30%)")]
         [Slider(0, 100)]
         public int rifleAccuracyRange5 = 30;
 
         [Name("SA.GUN_DAMAGE", Localize = true)]
-        [Description("Adjust damage bonus. (Game default = 20%)")]
+        [Description("Бонус урона. (Game default = 20%)")]
         [Slider(0, 200)]
         public int rifleDamage5 = 20;
 
         [Name("SA.GUN_DEGRADE_USE", Localize = true)]
-        [Description("Reduce the amount of condition rifles lose after each use. (Game default = 50%)")]
+        [Description("Снижение износа винтовки за каждый выстрел. (Game default = 50%)")]
         [Slider(0, 100)]
         public int rifleLessDegradeOnUse5 = 50;
 
         [Name("SA.GUN_AIM_ASSIST", Localize = true)]
-        [Description("Adjust the bonus to aim assist. (Game default = 0.6)")]
+        [Description("Бонус к помощи прицеливания. (Game default = 0.6)")]
         [Slider(0.00f, 1.00f, NumberFormat = "{0:#.00}")]
         public float rifleAimAssist5 = 0.60f;
 
         [Name("SA.RIFLE_EFFECTIVE_RANGE", Localize = true)]
-        [Description("Adjust the effective range of rifles. \n(Game default = 250)")]
+        [Description("Эффективная дальность стрельбы из винтовки. \n(Game default = 250)")]
         [Slider(0, 350)]
         public int rifleEffectiveRange5 = 250;
 
         [Name("SA.RIFLE_STABILITY", Localize = true)]
-        [Description("Adjust the bonus to stability. (Game default = 50)")]
+        [Description("Бонус к стабилизации прицела. (Game default = 50)")]
         [Slider(0, 100)]
         public int rifleStabilityBonus5 = 50;
 
@@ -1534,7 +1534,7 @@ namespace SkillAdjustment
         private bool smithTierX = false;
 
         [Name("         - ")]
-        [Description("Not adjustable!")]
+        [Description("Нельзя настроить!")]
         [Slider(-1, 0)]
         public readonly int smithTier1 = 0;
 
