@@ -84,16 +84,17 @@ namespace SkillAdjustment
             if (index == 0 && !string.IsNullOrEmpty(__result))
                 sb.Append(__result.TrimEnd());
 
-            AppendBenefit(sb, degradeOnUse[index], "Per-use condition degradation reduced by {0}%");
-            AppendBenefit(sb, damage[index],        "Damage increased by {0}%");
-            AppendBenefit(sb, crit[index],          "Critical hit chance increased by {0}%");
-            AppendBenefit(sb, recoil[index],        "Recoil compensation increased by {0}%");
-            AppendBenefit(sb, struggle[index],      "Struggle effectiveness increased by {0}%");
+            bool ru = Il2Cpp.Localization.Language == "Russian";
+            AppendBenefit(sb, degradeOnUse[index], ru ? "Износ за выстрел снижен на {0}%" : "Per-use condition degradation reduced by {0}%");
+            AppendBenefit(sb, damage[index],        ru ? "Урон увеличен на {0}%" : "Damage increased by {0}%");
+            AppendBenefit(sb, crit[index],          ru ? "Шанс крит. попадания увеличен на {0}%" : "Critical hit chance increased by {0}%");
+            AppendBenefit(sb, recoil[index],        ru ? "Компенсация отдачи увеличена на {0}%" : "Recoil compensation increased by {0}%");
+            AppendBenefit(sb, struggle[index],      ru ? "Эффективность в схватке увеличена на {0}%" : "Struggle effectiveness increased by {0}%");
 
             if (repairBonus[index] > 0)
-                AppendLine(sb, $"{repairBonus[index]} Condition per repair action");
+                AppendLine(sb, ru ? $"+{repairBonus[index]} к состоянию за ремонт" : $"{repairBonus[index]} Condition per repair action");
 
-            var aimLabel = GetAimAssistLabel(aimAngle[index]);
+            var aimLabel = ru ? GetAimAssistLabelRu(aimAngle[index]) : GetAimAssistLabel(aimAngle[index]);
             if (!string.IsNullOrEmpty(aimLabel))
                 AppendLine(sb, aimLabel);
 
@@ -120,6 +121,16 @@ namespace SkillAdjustment
             if (angle <= 65)  return "Aim assist: Moderate";
             if (angle <= 85)  return "Aim assist: High";
             return "Aim assist: Very High";
+        }
+
+        private static string GetAimAssistLabelRu(int angle)
+        {
+            if (angle <= 0)   return null;
+            if (angle <= 19)  return "Помощь прицеливания: Низкая";
+            if (angle <= 34)  return "Помощь прицеливания: Незначительная";
+            if (angle <= 65)  return "Помощь прицеливания: Средняя";
+            if (angle <= 85)  return "Помощь прицеливания: Высокая";
+            return "Помощь прицеливания: Очень высокая";
         }
     }
 }

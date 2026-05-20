@@ -62,9 +62,10 @@ namespace SkillAdjustment
             if (index == 0 && !string.IsNullOrEmpty(__result))
                 sb.Append(__result.TrimEnd());
 
-            AppendBenefit(sb, frozen[index],  "Can harvest {0}% frozen carcasses by hand");
-            AppendBenefit(sb, hideGut[index], "{0}% reduction in hide or gut harvesting times");
-            AppendBenefit(sb, meat[index],    "{0}% reduction in meat harvesting times");
+            bool ru = Il2Cpp.Localization.Language == "Russian";
+            AppendBenefit(sb, frozen[index],  ru ? "Разделка голыми руками при {0}% заморозке" : "Can harvest {0}% frozen carcasses by hand");
+            AppendBenefit(sb, hideGut[index], ru ? "Время разделки шкур/кишок сокращено на {0}%" : "{0}% reduction in hide or gut harvesting times");
+            AppendBenefit(sb, meat[index],    ru ? "Время разделки мяса сокращено на {0}%" : "{0}% reduction in meat harvesting times");
 
             __result = sb.ToString();
         }

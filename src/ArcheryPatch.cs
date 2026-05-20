@@ -75,14 +75,15 @@ namespace SkillAdjustment
             if (index == 0 && !string.IsNullOrEmpty(__result))
                 sb.Append(__result.TrimEnd());
 
-            AppendBenefit(sb, sway[index],      "Bow sway reduced by {0}%");
-            AppendBenefit(sb, damage[index],    "Arrow damage increased by {0}%");
-            AppendBenefit(sb, crit[index],      "Critical hit chance increased by {0}%");
-            AppendBenefit(sb, bleed[index],     "Bleed out time reduced by {0}%");
-            AppendBenefit(sb, condition[index], "Per-use bow condition loss reduced by {0}%");
+            bool ru = Il2Cpp.Localization.Language == "Russian";
+            AppendBenefit(sb, sway[index],      ru ? "Раскачка лука снижена на {0}%" : "Bow sway reduced by {0}%");
+            AppendBenefit(sb, damage[index],    ru ? "Урон стрелы увеличен на {0}%" : "Arrow damage increased by {0}%");
+            AppendBenefit(sb, crit[index],      ru ? "Шанс крит. попадания увеличен на {0}%" : "Critical hit chance increased by {0}%");
+            AppendBenefit(sb, bleed[index],     ru ? "Время кровопотери сокращено на {0}%" : "Bleed out time reduced by {0}%");
+            AppendBenefit(sb, condition[index], ru ? "Износ лука за выстрел снижен на {0}%" : "Per-use bow condition loss reduced by {0}%");
 
             if (ShouldShowCrouch(index, s.CrouchLevel))
-                AppendRawLine(sb, "Can fire bow when crouched");
+                AppendRawLine(sb, ru ? "Можно стрелять из лука на корточках" : "Can fire bow when crouched");
 
             __result = sb.ToString();
         }

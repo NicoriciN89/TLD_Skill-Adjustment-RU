@@ -60,9 +60,10 @@ namespace SkillAdjustment
             if (index == 0 && !string.IsNullOrEmpty(__result))
                 sb.Append(__result.TrimEnd());
 
-            AppendBenefit(sb, fishWeight[index],  "{0}% to average fish weight");
-            AppendBenefit(sb, lineBreak[index],   "{0}% chance of line break on catch");
-            AppendBenefit(sb, fishingTime[index], "Fishing time reduced by {0}%");
+            bool ru = Il2Cpp.Localization.Language == "Russian";
+            AppendBenefit(sb, fishWeight[index],  ru ? "+{0}% к весу пойманной рыбы" : "{0}% to average fish weight");
+            AppendBenefit(sb, lineBreak[index],   ru ? "{0}% шанс обрыва лески" : "{0}% chance of line break on catch");
+            AppendBenefit(sb, fishingTime[index], ru ? "Время рыбалки сокращено на {0}%" : "Fishing time reduced by {0}%");
 
             __result = sb.ToString();
         }

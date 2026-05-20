@@ -90,16 +90,17 @@ namespace SkillAdjustment
             if (index == 0 && !string.IsNullOrEmpty(__result))
                 sb.Append(__result.TrimEnd());
 
-            AppendBenefit(sb, crit[index],           "Critical hit chance increased by {0}%");
-            AppendBenefit(sb, repairBonus[index],    "{0} Condition per repair action");
-            AppendBenefit(sb, accuracyRange[index],  "Accuracy range increased by {0}%");
-            AppendBenefit(sb, damage[index],         "Damage increased by {0}%");
-            AppendBenefit(sb, degradeOnUse[index],   "Per-use condition degradation reduced by {0}%");
-            AppendBenefit(sb, effectiveRange[index], "Effective range increased by {0}");
-            AppendBenefit(sb, stabilityBonus[index], "Stability Bonus increased by {0}%");
+            bool ru = Il2Cpp.Localization.Language == "Russian";
+            AppendBenefit(sb, crit[index],           ru ? "Шанс крит. попадания увеличен на {0}%" : "Critical hit chance increased by {0}%");
+            AppendBenefit(sb, repairBonus[index],    ru ? "+{0} к состоянию за ремонт" : "{0} Condition per repair action");
+            AppendBenefit(sb, accuracyRange[index],  ru ? "Точность увеличена на {0}%" : "Accuracy range increased by {0}%");
+            AppendBenefit(sb, damage[index],         ru ? "Урон увеличен на {0}%" : "Damage increased by {0}%");
+            AppendBenefit(sb, degradeOnUse[index],   ru ? "Износ за выстрел снижен на {0}%" : "Per-use condition degradation reduced by {0}%");
+            AppendBenefit(sb, effectiveRange[index], ru ? "Эффективная дальность увеличена на {0}" : "Effective range increased by {0}");
+            AppendBenefit(sb, stabilityBonus[index], ru ? "Бонус стабилизации увеличен на {0}%" : "Stability Bonus increased by {0}%");
 
             if (aimAssist[index] >= 0.1f)
-                AppendLine(sb, $"Increase aim assist angle degree: {aimAssist[index]:F2}");
+                AppendLine(sb, ru ? $"Угол помощи прицеливания: {aimAssist[index]:F2}°" : $"Increase aim assist angle degree: {aimAssist[index]:F2}");
 
             __result = sb.ToString();
         }

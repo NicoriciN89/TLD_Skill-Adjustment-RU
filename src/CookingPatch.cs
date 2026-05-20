@@ -63,14 +63,15 @@ namespace SkillAdjustment
             if (index == 0 && !string.IsNullOrEmpty(__result))
                 sb.Append(__result.TrimEnd());
 
-            Append(sb, bonus[index],  "+{0}% calories from cooked food");
-            Append(sb, reduce[index], "Cooking times reduced by {0}%");
-            Append(sb, ready[index],  "Ready times increased by {0}%");
+            bool ru = Il2Cpp.Localization.Language == "Russian";
+            Append(sb, bonus[index],  ru ? "+{0}% калорий от приготовленной еды" : "+{0}% calories from cooked food");
+            Append(sb, reduce[index], ru ? "Время приготовления сокращено на {0}%" : "Cooking times reduced by {0}%");
+            Append(sb, ready[index],  ru ? "Время готовности увеличено на {0}%" : "Ready times increased by {0}%");
 
             if (UnlocksCalorieLoss(index, s.noCalorieLossLevel))
-                AppendRaw(sb, "No calorie loss when smashing open cans");
+                AppendRaw(sb, ru ? "Нет потери калорий при вскрытии консервов" : "No calorie loss when smashing open cans");
             if (UnlocksPoison(index, s.noPoisonLevel))
-                AppendRaw(sb, "Never get parasites or food poisoning");
+                AppendRaw(sb, ru ? "Нет паразитов и пищевого отравления" : "Never get parasites or food poisoning");
 
             __result = sb.ToString();
         }

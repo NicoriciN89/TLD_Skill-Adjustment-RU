@@ -60,12 +60,13 @@ namespace SkillAdjustment
 
             var sb = new StringBuilder();
 
-            AppendBenefit(sb, baseChance[index],    "{0}% chance to start fires");
-            AppendBenefit(sb, durationBonus[index], "Fires last {0}% longer");
-            AppendBenefit(sb, fasterStart[index],   "Fires start {0}% faster");
+            bool ru = Il2Cpp.Localization.Language == "Russian";
+            AppendBenefit(sb, baseChance[index],    ru ? "{0}% шанс успешного розжига" : "{0}% chance to start fires");
+            AppendBenefit(sb, durationBonus[index], ru ? "Огонь горит на {0}% дольше" : "Fires last {0}% longer");
+            AppendBenefit(sb, fasterStart[index],   ru ? "Розжиг на {0}% быстрее" : "Fires start {0}% faster");
 
             if (UnlocksTinder(index, s.tinderLevelRequirement))
-                AppendRaw(sb, "Can start fires without tinder");
+                AppendRaw(sb, ru ? "Можно разводить огонь без трута" : "Can start fires without tinder");
 
             __result = sb.ToString();
         }

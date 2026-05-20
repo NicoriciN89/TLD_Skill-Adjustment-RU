@@ -64,10 +64,11 @@ namespace SkillAdjustment
 
             var sb = new StringBuilder();
 
-            AppendBenefit(sb, successChance[index],      "{0}% chance of successful repair");
-            AppendBenefit(sb, conditionBonus[index],     "{0}% greater item condition increase");
-            AppendBenefit(sb, repairTimeDecrease[index], "Repair time decreased by {0}%");
-            AppendBenefit(sb, sewingDegrade[index],      "{0}% reduction of sewing kit wear");
+            bool ru = Il2Cpp.Localization.Language == "Russian";
+            AppendBenefit(sb, successChance[index],      ru ? "{0}% шанс успешной починки" : "{0}% chance of successful repair");
+            AppendBenefit(sb, conditionBonus[index],     ru ? "+{0}% к состоянию после починки" : "{0}% greater item condition increase");
+            AppendBenefit(sb, repairTimeDecrease[index], ru ? "Время починки сокращено на {0}%" : "Repair time decreased by {0}%");
+            AppendBenefit(sb, sewingDegrade[index],      ru ? "Износ швейного набора снижен на {0}%" : "{0}% reduction of sewing kit wear");
 
             __result = sb.ToString();
         }

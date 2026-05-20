@@ -83,10 +83,11 @@ namespace SkillAdjustment
 
             var sb = new StringBuilder();
 
-            AppendBenefit(sb, repairCon[index],    "{0}% bonus to milling repair success");
-            AppendBenefit(sb, repairChance[index], "{0}% bonus milling repair condition");
-            AppendBenefit(sb, ammoCraft[index],    "Crafted ammunition condition is {0}%");
-            AppendBenefit(sb, ammoHarvest[index],  "{0}% chance of ammunition component harvesting");
+            bool ru = Il2Cpp.Localization.Language == "Russian";
+            AppendBenefit(sb, repairCon[index],    ru ? "{0}% бонус к успеху ремонта на станке" : "{0}% bonus to milling repair success");
+            AppendBenefit(sb, repairChance[index], ru ? "{0}% бонус к состоянию после ремонта на станке" : "{0}% bonus milling repair condition");
+            AppendBenefit(sb, ammoCraft[index],    ru ? "Состояние крафтовых патронов: {0}%" : "Crafted ammunition condition is {0}%");
+            AppendBenefit(sb, ammoHarvest[index],  ru ? "{0}% шанс извлечения компонентов патронов" : "{0}% chance of ammunition component harvesting");
 
             __result = sb.ToString();
         }
